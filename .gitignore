@@ -1,0 +1,14 @@
+# Virtual Environment
+venv/
+
+# Pytest Cache & Temporary Files
+.pytest_cache/
+__pycache__/
+
+# Session tokens & storage state
+state.json
+
+# Test Artifacts (Screenshots/Videos)
+*.png
+*.jpeg
+*.mp4
